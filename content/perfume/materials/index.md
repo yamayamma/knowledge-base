@@ -15,6 +15,11 @@ tags:
 
 素材ごとに1ファイルで管理します。
 
+- [[perfume/materials/cashmeran|Cashmeran]]
+- [[perfume/materials/hedione|Hedione]]
+- [[perfume/materials/helvetolide|Helvetolide]]
+- [[perfume/materials/ionone-beta|Beta-Ionone]]
+
 ## Notes
 
 例: `ambroxan.md`, `musk-materials.md`

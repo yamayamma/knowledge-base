@@ -14,9 +14,10 @@ tags:
 
 ## Details
 
-- [[perfume/materials|Materials]]
-- [[perfume/formulas|Formulas]]
-- [[perfume/logs|Logs]]
+- [[perfume/materials/index|Materials]] (香料素材)
+- [[perfume/formulas/index|Formulas]] (配合レシピ)
+- [[perfume/logs/index|Logs]] (試作・活動ログ)
+- [[perfume/goods/purchase-list|購入品リスト]] (道具・材料リスト)
 
 ## Notes
 
