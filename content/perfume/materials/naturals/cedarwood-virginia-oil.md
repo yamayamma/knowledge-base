@@ -1,0 +1,46 @@
+---
+title: Cedarwood Virginia Oil
+description: Cedarwood Virginia Oil の香料特性と試香記録
+tags:
+  - perfume/material
+  - perfume/material/natural
+  - perfume/odor/woody
+status: draft
+created: 2026-08-10
+updated: 2026-08-10
+---
+
+# Cedarwood Virginia Oil
+
+## Profile
+
+- 種別: 天然香料
+- 香調: 乾いた鉛筆、シダー、わずかにスモーキー
+- 役割: ドライウッドの骨格、他のウッドとの接続
+- 強さ: 中程度
+- 持続性: 長い
+- 試香開始濃度: 10%（評価用の目安）
+
+天然香料は産地、品種、抽出法、収穫年、供給元による差が大きいため、購入品情報を併記します。
+
+## Material details
+
+- 学名:
+- 使用部位:
+- 抽出法:
+- 産地:
+- 供給元:
+- ロット:
+
+## Personal evaluation
+
+未評価。
+
+## Safety
+
+試香濃度は処方への安全使用量ではありません。天然香料も制限対象成分を含む場合があります。使用前に購入品のSDS・アレルゲン情報、最新のIFRA Standards、適用地域の法規を確認します。
+
+## Sources
+
+- [Givaudan: Natural ingredients expertise](https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/expertise-technology)
+- [IFRA Standards](https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards)

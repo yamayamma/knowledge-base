@@ -1,0 +1,36 @@
+---
+title: Eugenol
+description: Eugenol の香料特性と試香記録
+tags:
+  - perfume/material
+  - perfume/material/aroma-chemical
+  - perfume/odor/spicy
+  - perfume/odor/floral
+status: draft
+created: 2026-08-10
+updated: 2026-08-10
+---
+
+# Eugenol
+
+## Profile
+
+- 種別: 合成単品香料
+- 香調: クローブ、スパイシー、カーネーション
+- 役割: スパイス、カーネーション、オリエンタル調
+- 強さ: 非常に強い
+- 持続性: 長い
+- 試香開始濃度: 1%（評価用の目安）
+
+## Personal evaluation
+
+未評価。
+
+## Safety
+
+試香濃度は処方への安全使用量ではありません。使用前に購入品のSDS、最新のIFRA Standards、適用地域の法規を確認します。
+
+## Sources
+
+- [IFRA Transparency List](https://ifrafragrance.org/transparency-list/about-the-ifra-transparency-list)
+- [IFRA Standards](https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards)
