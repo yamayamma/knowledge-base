@@ -18,6 +18,11 @@ tags:
 
 新規ノートには `templates/perfume-formula.md` をコピーして使います。
 
+### Formulas
+
+- [[perfume/formulas/woody-amber-01|Woody Amber 01]]
+- [[perfume/formulas/woody-musk-01|Woody Musk 01]]
+
 ### 配合の記録
 
 - 計量単位は `g` とし、予定量と実測量を残す

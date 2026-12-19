@@ -12,6 +12,7 @@ tags:
 
 - [[perfume/materials/aroma-chemicals/ambroxan|Ambroxan]]
 - [[perfume/materials/aroma-chemicals/cashmeran|Cashmeran]]
+- [[perfume/materials/aroma-chemicals/cetalox|Cetalox]]
 - [[perfume/materials/aroma-chemicals/iso-e-super|Iso E Super]]
 - [[perfume/materials/aroma-chemicals/javanol|Javanol]]
 
